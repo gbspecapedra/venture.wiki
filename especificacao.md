@@ -68,6 +68,10 @@ Homens e mulheres, de 16 a 34 anos, sem exigência de formação, que gostam de 
 * RN03 - A senha do usuário deve ser no mínimo 8 caracteres.
 * RN04 - O usuário precisa estar autenticado na aplicação para acessar o dashboard.
 
+### Limitações e Restrições (LR)
+
+* LR01 - A interface do sistema não oferecerá nível avançado de adaptação a navegadores (browsers) Internet Explorer em qualquer versão.
+
 # Modelagem
 
 ## Diagrama de casos de uso
@@ -80,8 +84,3 @@ Administrador - Sem exigência de formação, conhecimento de informática varia
 Moderador - Sem exigência de formação, criador de conteúdo com conhecimento de informática variando do básico ao avançado.
 Player - Sem exigência de formação, de 16 a 34 anos, com variados níveis de conhecimento de jogos eletrônicos, jogador casual.
 FAD - Sistema externo, jogo de RPG de mesa online, faz integração com a aplicação web para criação e/ou participação em um jogo.
-
-
-### Limitações e Restrições (LR)
-
-LR01 - A interface do sistema não oferecerá nível avançado de adaptação a navegadores (browsers) Internet Explorer em qualquer versão.
