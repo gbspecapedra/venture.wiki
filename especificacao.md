@@ -2,6 +2,8 @@
 
 O projeto se constitui no desenvolvimento de uma aplicação web completa com módulo servidor e módulo cliente. 
 
+# Apresentação
+
 ## Contexto
 
 A busca por inovação é um desafio permanente das empresas que desejam alcançar um bom lugar no mercado. Neste sentido, encontrar formas para promover a discussão e o desenvolvimento de soluções inovadoras é uma das principais atividades que contribuem com esse objetivo. É nesse ponto que entra o Hackathon.
@@ -15,3 +17,21 @@ O objetivo da aplicação web é proporcionar para os jogadores de RPG de mesa o
 ## Público alvo
 
 Homens e mulheres, de 16 a 34 anos, sem exigência de formação, que gostam de jogos eletrônicos (computadores e/ou celulares), considerados jogadores casuais. Aquele que joga despretensiosamente, ou seja, joga apenas para se divertir, sem preocupações e pretensões complexas. Alguém que não precisa se preocupar se o jogo foi zerado, se os troféus foram conquistados, ou se ganhou. Preferência por relaxar e aproveitar, independentemente se teve ou não progressão no jogo.
+
+## Requisitos
+
+### Requisitos Funcionais (RF)
+
+RF01 - O sistema deve permitir a qualquer usuário, cadastrado ou não, visualizar perfis públicos de players através de um link.
+
+### Requisitos Não-Funcionais (RNF)
+
+RNF01 - O sistema deve ser 100% compatível com a web, utilizando navegadores (browsers) como clientes e servidores web como ambiente de provimento da aplicação e armazenamento de dados.
+
+### Regras de Negócio (RN)
+
+RN01 - Não é permitido cadastrar mais de um usuário com o mesmo e-mail.
+
+### Limitações e Restrições (LR)
+
+LR01 - A interface do sistema não oferecerá nível avançado de adaptação a navegadores (browsers) Internet Explorer em qualquer versão.
