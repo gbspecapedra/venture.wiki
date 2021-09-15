@@ -1,6 +1,6 @@
 # Scope
 
-The project consists in the development of a web application complete with server module and client module.
+The project consists in the development of a complete web application with server and client modules.
 
 # Introduction
 
@@ -47,3 +47,23 @@ You can view the project layout in the [web](https://www.figma.com/file/n0HOpITD
 ## Classes diagram
 
 Present the web application class diagram, briefly describing the classes and the relationships between them.
+
+# Project
+
+## Software Architecture
+
+The application will adopt the use of the Single Page Applications (SPA) model. One of the biggest advantages of this model is that the rendering is on the client side and removes load from the server that has a lot to do and little slack and tries to save on it by passing heavy work to the client that always has a lot of slack, helping even to reduce chances of attacks being successful. There is traffic reduction to the server and this is obviously very good, especially parts that are always the same just don't travel anymore.
+
+Furthermore, the SPA is extremely good for responsive sites and even offers a better user experience as the user won't have to see the page completely reloading over and over again.
+
+Although SPA has its drawbacks, there are many reasons to want to use it. No wonder it is the most used front-end application model today. And the cool thing is that since it's JavaScript, the community behind it is huge.
+
+## Information Architecture
+
+The application information is first viewed on a Landing Page (LP) - a page structured with the objective of converting visitors into registered users in the system.
+
+User registered and logged, then it is possible to navigate between the features available in the system.
+
+## Tests
+
+Present test plans (software tests, heuristic tests or usability tests) in addition to test records performed in your web application. (Module B - Sprint 1)
