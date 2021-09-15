@@ -80,7 +80,39 @@ O diagrama de casos de uso oferece uma visão global dos casos de uso e dos ator
 
 ## Atores
 
-Administrador - Sem exigência de formação, conhecimento de informática variando do básico ao avançado.
-Moderador - Sem exigência de formação, criador de conteúdo com conhecimento de informática variando do básico ao avançado.
-Player - Sem exigência de formação, de 16 a 34 anos, com variados níveis de conhecimento de jogos eletrônicos, jogador casual.
-FAD - Sistema externo, jogo de RPG de mesa online, faz integração com a aplicação web para criação e/ou participação em um jogo.
+* Administrador - Sem exigência de formação, conhecimento de informática variando do básico ao avançado.
+* Moderador - Sem exigência de formação, criador de conteúdo com conhecimento de informática variando do básico ao avançado.
+* Player - Sem exigência de formação, de 16 a 34 anos, com variados níveis de conhecimento de jogos eletrônicos, jogador casual.
+* FAD - Sistema externo, jogo de RPG de mesa online, faz integração com a aplicação web para criação e/ou participação em um jogo.
+
+## Detalhamento dos casos de uso
+
+Nesta seção, cada caso de uso deve ser detalhado. Esse detalhamento deve incluir uma descrição do caso de uso, a lista de atores que participam do caso de uso, as pré e pós-condições e os fluxos de eventos (básico, alternativo, de exceção, sub-fluxos, etc.).
+
+## Projeto de Interface
+
+Você pode visualizar o layout do projeto na versão [web](https://www.figma.com/file/n0HOpITD6ktjuBjSr5R8Eb/Venture?node-id=0%3A1). Necessário ter uma conta Figma para acessá-lo.
+
+## Diagrama de classes
+
+Apresente o diagrama de classes da aplicação web, descrevendo, sucintamente, as classes e as relações entre elas.
+
+# Projeto
+
+## Arquitetura de Software
+
+A aplicação adotará o uso do modelo de Single Page Applications (SPA). Uma das maiores vantagens desse modelo, é a renderização ser no lado do cliente e retira carga do servidor que tem muito o que fazer e pouca folga e procura economizar nele passando o trabalho pesado para o cliente que sempre tem muita folga, ajudando inclusive reduzir chances de ataques serem bem sucedidos. Há redução de tráfego até o servidor e isso obviamente é muito bom, especialmente partes que são sempre iguais simplesmente não trafegam mais.
+
+Além disso, o SPA é extremamente bom para sites responsivos e ainda oferece uma melhor experiência para o usuário, pois o mesmo não terá que ver a página recarregando completamente inúmeras vezes.
+
+Embora SPA tenha suas desvantagens, existem muitas razões para querer usar. Não é à toa que é o modelo de aplicações front-end mais utilizado da atualidade. E o legal é que como se trata de JavaScript, a comunidade por trás disso é gigantesca.
+
+## Arquitetura da Informação
+
+A informação da aplicação é primeiramente visualizada em uma Landing Page (LP) - uma página estruturada com o objetivo de converter visitantes em usuários cadastrados no sistema.
+
+Usuário cadastrado e logado é possível então realizar a navegação entre as funcionalidades disponíveis no sistema.
+
+## Testes
+
+Apresente os planos de testes (testes de software, testes heurísticos ou testes de usabilidade) além dos registros de testes realizados em sua aplicação Web. (Módulo B - Sprint 1)
