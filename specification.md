@@ -22,11 +22,55 @@ Men and women, from 16 to 34 years old, without training requirements, who enjoy
 
 ### Functional Requirements (RF)
 
+* RF01 - The system should allow any user, registered or not, to view public player profiles through a link.
+* RF02 - The system should allow users to log in with the possibility of registering a new user autonomously by people who are not yet registered.
+* RF03 - The system should allow controlling of access to the various functionalities from user profiles, such as the following: administrator, moderator and player.
+* RF04 - The system should allow the user to access an exclusive dashboard and view all the games created and all in which they are participating.
+* RF05 - The system must allow the user to access the game to play.
+* RF06 - The system should allow the user to edit a public player profile.
+* RF07 - The system should allow the user to participate in forum discussions.
+* RF08 - The system should allow the administrator and moderator to register players.
+* RF09 - The system should allow the moderator to create/edit/remove game guides.
+* RF10 - The system should allow the moderator to ban a player for a period according to their conduct in the forum.
+* RF11 - The system should allow the administrator to edit/remove a player.
+* RF12 - The system should allow the administrator to manage permissions.
+* RF13 - The system should allow the administrator to obtain the list of registered players per week.
+* RF14 - The system should allow the administrator to obtain the list of active players per week.
+* RF15 - The system should allow the administrator to obtain the list of registered players per month.
+* RF16 - The system should allow the administrator to obtain the list of players banned for misconduct.
+* RF17 - The system should allow the administrator to obtain the list of visitors on the home page.
+
 ### Non-functional Requirements (RNF)
+
+* RNF01 - The system must be 100% web compatible, using browsers as clients and web servers as the application provisioning and data storage environment.
+* RNF02 - The system interface must present an advanced level of adaptation to mobile devices, being correctly presented on tablets and cell phones, in addition to desktops.
+* RNF03 - The system must feature integration with OAuth-based authentication servers for new user registration.
+* RNF04 - User passwords must be stored encrypted.
+* RNF05 - The system must have at least one main navigation tool that gives access to all the functionalities that the system provides.
+* RNF06 - The system must be structured with at least 4 entities for which complete registration screens must be provided complying with the following items:
+ * The screen should offer all CRUD operations (Create/Retrieve/Update/Delete);
+ * The screen must provide data export functionality in Excel or PDF format;
+ * In the registration fields that are associated with other entities in the system, a lookup mechanism for the data of the other entity must be provided, in addition to the possibility of informing the respective code of the associated entity.
+* RNF07 - The system must present at least one feature for registering two associated entities (master/detail) on the same screen.
+* RNF08 - The system must have at least four additional features. Each additional functionality must be handled on a screen distinct from the others.
+* RNF09 - The system must have at least one feature that presents the system statistics graphically, showing at least 5 indicators.
+* RNF10 - The system must be developed with:
+ * Front End: JavaScript with ECMAScript and TypeScript. Using the React.js interface library and the Next.js framework;
+ * Back End: Node.js with ECMAScript and TypeScript. Using the Adonis.js framework;
+ * Banco de Dados: Postgres Relational Object Database;
+ * Deploy: Front end at Vercel, Back end and database at Heroku.
+* RNF11 - For the development of the system, a ready-made platform for managing content sites such as Wordpress, Drupal, Joomla or similar cannot be used.
 
 ### Business Rules (RN)
 
+* RN01 - It is not allowed to register more than one user with the same email.
+* RN02 - It is not allowed to register user without e-mail.
+* RN03 - User password must be at least 8 characters long.
+* RN04 - The user needs to be authenticated in the application to access the dashboard.
+
 ### Limitations and Restrictions (LR)
+
+* LR01 - The system interface will not offer advanced level of adaptation to Internet Explorer browsers in any version.
 
 # Modeling
 
