@@ -12,6 +12,8 @@ Os Hackathons fazem sucesso em empresas de diferentes setores, inclusive no proj
 
 Desta forma, a proposta para este projeto é o desenvolvimento da aplicação web com gerenciamento de players, finalizando então o projeto de jogo de RPG de mesa online desenvolvido anteriormente.
 
+![Lean Canvas](https://github.com/gisabernardess/venture/blob/main/.github/lean-canvas.png)
+
 O objetivo da aplicação web é proporcionar para os jogadores de RPG de mesa online um dashboard exclusivo, mostrando todos os jogos criados e todos dos quais estão participando. Além de disponibilizar um perfil público de player e guias de jogo.
 
 ## Público alvo
@@ -78,6 +80,8 @@ Homens e mulheres, de 16 a 34 anos, sem exigência de formação, que gostam de 
 
 O diagrama de casos de uso oferece uma visão global dos casos de uso e dos atores que dele participam.
 
+![Use Cases](https://github.com/gisabernardess/venture/blob/main/.github/use-cases.png)
+
 ## Atores
 
 * Administrador - Sem exigência de formação, conhecimento de informática variando do básico ao avançado.
@@ -107,11 +111,15 @@ Além disso, o SPA é extremamente bom para sites responsivos e ainda oferece um
 
 Embora SPA tenha suas desvantagens, existem muitas razões para querer usar. Não é à toa que é o modelo de aplicações front-end mais utilizado da atualidade. E o legal é que como se trata de JavaScript, a comunidade por trás disso é gigantesca.
 
+![Software Architecture](https://github.com/gisabernardess/venture/blob/main/.github/software-architecture.png)
+
 ## Arquitetura da Informação
 
 A informação da aplicação é primeiramente visualizada em uma Landing Page (LP) - uma página estruturada com o objetivo de converter visitantes em usuários cadastrados no sistema.
 
 Usuário cadastrado e logado é possível então realizar a navegação entre as funcionalidades disponíveis no sistema.
+
+![Information Architecture](https://github.com/gisabernardess/venture/blob/main/.github/information-architecture.png)
 
 ## Testes
 
